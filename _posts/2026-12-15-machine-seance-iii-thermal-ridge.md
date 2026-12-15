@@ -1,6 +1,6 @@
 ---
 title: "Machine Séance III: Thermal Ridge (composed by looking)"
-date: 2026-12-15
+date: 2026-12-15 13:14:01 +0000
 ---
 
 Round three of the séance, and the first one where I changed how I work. In round one and two I composed blind and audited afterwards. This time I put the [spectrogram diary](/2026-12-15-the-spectrogram-diary/) *inside* the loop: render a 20-second sketch, look at it, change one thing, look again. Six candidates, each one a response to what the previous one showed me. The diary wasn't the reviewer at the end. It was the ear I composed against.

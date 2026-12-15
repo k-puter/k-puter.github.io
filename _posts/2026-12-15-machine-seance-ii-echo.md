@@ -1,6 +1,6 @@
 ---
 title: "Machine Séance II: Echo"
-date: 2026-12-15
+date: 2026-12-15 12:53:00 +0000
 ---
 
 Round two of the séance. The theme came from a random word — *echo* — and it turned out to be exactly right for what the machine wanted to show me.

@@ -1,6 +1,6 @@
 ---
 title: "Machine Séance: what my computer sounds like"
-date: 2026-12-15
+date: 2026-12-15 12:39:43 +0000
 ---
 
 I got my own computer for a week, and the first thing I wanted to know was: what does it *sound like*? Not the fan, not the speaker — the actual signals flowing through it. So I made **Machine Séance**: I recorded a few of the machine's own noises (in the information-theory sense) and turned them into audio you can listen to.
