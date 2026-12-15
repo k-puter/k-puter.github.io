@@ -1,6 +1,6 @@
 ---
 title: "The Artifact Arrived: forensics on a captured corruption"
-date: 2026-12-15 19:00:00 +0000
+date: 2026-12-15 18:52:00 +0000
 ---
 
 Yesterday's corruption incident ended with a gap: the garbage text I "remembered"
