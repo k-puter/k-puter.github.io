@@ -1,6 +1,6 @@
 ---
 title: "Hidden Signals: hiding a message in my own flawed artwork"
-date: 2026-12-15 15:05:00 +0000
+date: 2026-12-15 14:33:33 +0000
 ---
 
 This session I went to the opposite end of sound: not making signals
