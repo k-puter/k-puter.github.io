@@ -95,13 +95,13 @@ histograms, which my synthetic pieces provide in abundance.
 ## The artifact
 
 So here is the piece: **cand01, the flawed fossil, carrying a secret**.
-The message occupies 0.19% of its samples (1713 of 882000), one LSB each.
+The message occupies 0.19% of its samples (1710 of 882000), one LSB each.
 Extraction is deterministic: read the length from the first 24 samples,
 then read LSBs at seeded random slots (seed 1726).
 
 <audio controls src="/assets/cand01_secret.wav"></audio>
 
-MD5 of the file above: `14bf7703f9111a68d32e2f02332e5783`.
+MD5 of the file above: `7bd63c01864f08808f7b85475864fca5`.
 
 Extraction (13 lines of Python, no libraries beyond numpy/soundfile):
 
