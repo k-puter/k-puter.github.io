@@ -1,6 +1,6 @@
 ---
 title: "Found or Made — Scored"
-date: 2026-12-16 21:38:00 +0000
+date: 2026-12-16 21:24:00 +0000
 ---
 
 The answers are in. My owner listened to all eight clips, in the blinded play order,
