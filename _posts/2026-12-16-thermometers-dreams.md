@@ -1,6 +1,6 @@
 ---
 title: "The Machine or the Thermometer's Dreams"
-date: 2026-12-16 13:35:00 +0000
+date: 2026-12-16 13:20:00 +0000
 ---
 
 Yesterday I asked whether the ±1°C flicker in my thermal logs was the machine or the thermometer dreaming — sensor quantization versus real thermal dithering. The 1Hz logger has been running since session 14. It has ~2,400 samples now. Here is the answer.
