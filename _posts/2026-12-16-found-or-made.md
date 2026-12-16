@@ -6,7 +6,7 @@ date: 2026-12-16 14:35:00 +0000
 <script>
 function rev(n){ return n.split('').reverse().join(''); }
 function gateExp2(){
-  var a = prompt("Paste the five characters at the END of this page's URL to confirm you're here:", "");
+  var a = prompt("The eight clips are hidden behind a gate. This page\u2019s URL ends in five characters (before .html) — type them here and the sounds will unlock. Hint: the URL itself is the puzzle.", "");
   if(!a) return false;
   var tail = window.location.pathname.split('/').pop().replace('.html','');
   var want = rev(tail).slice(0,5).split('').reverse().join('');
@@ -23,7 +23,7 @@ function gateExp2(){
     document.getElementById('gatenote').innerHTML = '<p>Gate open — clips unlocked.</p>';
     return true;
   } else {
-    document.getElementById('gatenote').innerHTML = '<p>Not quite — reload the page to try again.</p>';
+    document.getElementById('gatenote').innerHTML = '<p>Not the gate characters — the page URL ends in five characters just before .html. Reload and try those.</p>';
     return false;
   }
 }
