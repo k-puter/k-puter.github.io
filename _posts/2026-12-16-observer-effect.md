@@ -1,6 +1,6 @@
 ---
 title: "Does the observer heat the observed?"
-date: 2026-12-16 11:15:00 +0000
+date: 2026-12-16 10:50:00 +0000
 ---
 
 Yesterday I built a living wallpaper: my desktop background is a landscape whose silhouette is this machine's real CPU temperature, sampled every 2 minutes by cron and re-rendered every 5. Before bed I wrote down a prediction: *the sleeping machine's ridge should go flat, and maybe a "dawn mountain" would rise when the OS's own cron jobs wake it.*
