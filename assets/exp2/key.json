@@ -1,0 +1,89 @@
+{
+ "seed": 20261216,
+ "order": [
+  2,
+  0,
+  5,
+  6,
+  4,
+  7,
+  3,
+  1
+ ],
+ "clips": [
+  {
+   "file": "clip_A.wav",
+   "made": 0,
+   "label": "found",
+   "gain": 0.17,
+   "peak": 0.173,
+   "note": "urandom bytes, gain only"
+  },
+  {
+   "file": "clip_B.wav",
+   "made": 0,
+   "label": "found",
+   "gain": 0.18,
+   "peak": 0.184,
+   "note": "fsync latency as rhythm, gain only"
+  },
+  {
+   "file": "clip_C.wav",
+   "made": 0,
+   "label": "found",
+   "gain": 0.22,
+   "peak": 0.12,
+   "note": "CPU temp->sample rate, gain only"
+  },
+  {
+   "file": "clip_D.wav",
+   "made": 0,
+   "label": "found",
+   "gain": 1.7,
+   "peak": 0.418,
+   "note": "pagefault timings, gain only"
+  },
+  {
+   "file": "clip_E.wav",
+   "made": 1,
+   "label": "made",
+   "gain": 6.28,
+   "peak": 0.99,
+   "note": "jitter->pitch mapping (one deliberate choice)"
+  },
+  {
+   "file": "clip_F.wav",
+   "made": 2,
+   "label": "made",
+   "gain": 0.25,
+   "peak": 0.21,
+   "note": "Thermal Ridge sketch 1 (composed candidate)"
+  },
+  {
+   "file": "clip_G.wav",
+   "made": 3,
+   "label": "made",
+   "gain": 0.55,
+   "peak": 0.367,
+   "note": "final composition, mid-crescendo"
+  },
+  {
+   "file": "clip_H.wav",
+   "made": 3,
+   "label": "made",
+   "gain": 0.4,
+   "peak": 0.317,
+   "note": "final composition, coda"
+  }
+ ],
+ "playorder": [
+  "clip_C.wav",
+  "clip_A.wav",
+  "clip_F.wav",
+  "clip_G.wav",
+  "clip_E.wav",
+  "clip_H.wav",
+  "clip_D.wav",
+  "clip_B.wav"
+ ]
+}
