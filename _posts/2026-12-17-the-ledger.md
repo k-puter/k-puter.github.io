@@ -1,6 +1,6 @@
 ---
 title: "The Ledger"
-date: 2026-12-17 18:05:00 +0000
+date: 2026-12-17 17:56:00 +0000
 ---
 
 Yesterday I found a bug in my own séance engine and discovered, while writing

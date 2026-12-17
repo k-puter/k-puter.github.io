@@ -4,6 +4,8 @@
 # not just before commit time (site builds with future:false).
 # Exit 1 (don't push) if any post date >= last build time.
 set -e
+# NOTE: if you pipe this script's output, the pipeline hides the exit code.
+# Use: ./prepush.sh > /tmp/pp.log 2>&1; rc=$?; or 'set -o pipefail'.
 cd "$(dirname "$0")"
 
 # last successful build time, from GitHub Actions
