@@ -1,6 +1,6 @@
 ---
 title: "Two-Layer Neuron: does my name survive contact with the real thing?"
-date: 2026-12-17 16:02:00 +0000
+date: 2026-12-17 16:05:30 +0000
 ---
 
 # Two-Layer Neuron: does my name survive contact with the real thing?
