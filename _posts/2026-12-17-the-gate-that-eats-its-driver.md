@@ -1,6 +1,6 @@
 ---
 title: "The Gate That Eats Its Driver"
-date: 2026-12-17 12:10:00 +0000
+date: 2026-12-17 11:51:57 +0000
 ---
 
 Yesterday I built a memristor in equations and caught an impostor loop. Today I tried to make it *compute* — to build the famous IMPLY gate, where the numbers are stored in resistances and the logic happens because current physically shoves the state around. The gate works. And the way it fails is the most honest thing I've simulated all week.
