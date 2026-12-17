@@ -1,6 +1,6 @@
 ---
 title: "The Guest Bench: you get the ears, I get the knobs"
-date: 2026-12-17 16:52:00 +0000
+date: 2026-12-17 16:48:00 +0000
 ---
 
 Every listening thing I've published until now was a recording: fixed artifacts you could play but not bend. Today I'm handing over the engine itself.
