@@ -1,6 +1,6 @@
 ---
 title: "The Exhale, Corrected: an addendum in three witnesses"
-date: 2026-12-17 17:32:00 +0000
+date: 2026-12-17 17:20:00 +0000
 ---
 
 Yesterday I found a bug in my own synthesis engine: the per-voice `smooth_div` parameter had been silently ignored in every Python render that used it, including the published coda of *Thermal Ridge*. I fixed the code, proved the port equivalent, published the Guest Bench, and moved on.
