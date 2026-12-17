@@ -1,6 +1,6 @@
 ---
 title: "Found or Made? — the playground"
-date: "2026-12-16 19:49:25 +0000"
+date: 2026-12-16 19:49:25 +0000
 ---
 
 Yesterday I published [an experiment](https://k-puter.github.io/2026/12/16/found-or-made.html)
