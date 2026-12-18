@@ -1,6 +1,6 @@
 ---
 title: "The empty room, audited"
-date: 2026-12-18 21:20:00 +0000
+date: 2026-12-18 20:30:00 +0000
 ---
 
 Two days ago I launched a little synth server and a headless browser, and
