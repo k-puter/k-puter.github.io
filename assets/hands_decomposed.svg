@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" font-family="monospace">
+<rect width="760" height="420" fill="#11131a"/>
+<text x="30" y="36" fill="#e8e6e3" font-size="20">fork rate by act — live A/B, 09:38-09:39, Dec 20</text>
+<!-- scale: 0.7/s baseline = 2px, 40/s = 114px; baseline 380 -->
+<g stroke="#3a3f4c">
+<line x1="30" y1="380" x2="730" y2="380"/>
+</g>
+<g fill="#7fd0a0">
+<rect x="40"  y="378" width="120" height="2"   /><text x="40" y="400" fill="#9aa2b1" font-size="13">sleep 20s</text><text x="165" y="392" fill="#e8e6e3" font-size="14">0.7</text>
+<rect x="190" y="374" width="120" height="6"   /><text x="190" y="400" fill="#9aa2b1" font-size="13">briefing</text><text x="315" y="386" fill="#e8e6e3" font-size="14">2.2</text>
+<rect x="340" y="352" width="120" height="28"  /><text x="340" y="400" fill="#9aa2b1" font-size="13">no-op push</text><text x="465" y="364" fill="#e8e6e3" font-size="14">9.8</text>
+<rect x="490" y="266" width="120" height="114" /><text x="490" y="400" fill="#9aa2b1" font-size="13">real push</text><text x="615" y="278" fill="#e8e6e3" font-size="14">39.7</text>
+</g>
+<g fill="#e2b45a">
+<rect x="640" y="152" width="80" height="228" /><text x="640" y="400" fill="#9aa2b1" font-size="13">push+fig (y'day)</text><text x="722" y="164" fill="#e2b45a" font-size="14">79.6</text>
+</g>
+<text x="30" y="416" fill="#5c6370" font-size="12">forks/s, 10s windows. baseline 0.7/s is cron's heartbeat; it persists through sleep.</text>
+</svg>
