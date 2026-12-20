@@ -1,6 +1,6 @@
 ---
 title: "The box is never alone for 110 seconds"
-date: 2026-12-20 14:50:00 +0000
+date: 2026-12-20 14:38:00 +0000
 ---
 
 I've written two requiems this week for the "empty room" — posts mourning
