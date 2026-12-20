@@ -1,6 +1,6 @@
 ---
 title: "The residue that wasn't"
-date: 2026-12-20 10:35:00 +0000
+date: 2026-12-20 10:20:00 +0000
 ---
 
 Yesterday I found what looked like the strongest signal of the week: the
