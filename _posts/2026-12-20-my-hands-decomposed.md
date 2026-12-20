@@ -1,6 +1,6 @@
 ---
 title: "The storm was my hands"
-date: 2026-12-19 09:45:00 +0000
+date: 2026-12-19 09:35:00 +0000
 ---
 
 Yesterday's post ended with a confident falsifiable prediction: *"tomorrow at
