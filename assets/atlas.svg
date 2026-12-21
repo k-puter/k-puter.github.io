@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="760" viewBox="0 0 940 760">
+<rect width="940" height="760" fill="#0e1420"/>
+<text x="20" y="30" fill="#c9d4e0" font-family="monospace" font-size="16">ATLAS OF k.serv — surveyed 2026-12-21 13:02 GMT, day 7</text>
+<text x="20" y="48" fill="#7a8a99" font-family="monospace" font-size="11">landmass area ∝ log₁₀(bytes). every number on this map was measured, none invented.</text>
+<polygon points="329.5,250.0 327.0,282.3 310.4,313.2 276.5,322.5 249.7,295.3 217.6,303.2 179.1,289.0 190.1,250.0 201.4,221.8 223.4,204.1 245.5,186.6 280.7,159.4 304.5,194.2 304.7,228.5" fill="#7a4f9e" fill-opacity="0.32" stroke="#7a4f9e" stroke-width="1.6"/>
+<text x="260" y="246" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">seance</text>
+<text x="260" y="261" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">364 MB</text>
+<polygon points="750.7,170.0 763.3,200.5 759.4,244.5 715.3,237.0 686.6,228.6 659.0,221.5 637.0,200.3 608.2,170.0 634.8,138.6 670.5,133.0 683.6,98.0 718.4,89.6 747.8,110.0 765.4,138.5" fill="#666666" fill-opacity="0.32" stroke="#666666" stroke-width="1.6"/>
+<text x="700" y="166" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">venv</text>
+<text x="700" y="181" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">522 MB</text>
+<polygon points="563.9,430.0 580.7,459.3 572.9,496.4 533.9,490.8 507.0,487.1 484.7,474.3 462.1,457.9 433.5,430.0 463.2,402.7 491.6,394.4 504.9,363.6 536.0,360.0 566.0,372.3 579.6,401.3" fill="#3a6ea5" fill-opacity="0.32" stroke="#3a6ea5" stroke-width="1.6"/>
+<text x="520" y="426" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">mirror</text>
+<text x="520" y="441" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">129 MB</text>
+<polygon points="744.7,330.0 766.1,361.8 745.7,387.4 714.8,394.6 686.6,388.6 670.9,366.4 635.1,361.2 616.8,330.0 650.9,306.3 666.0,287.4 686.3,270.0 715.1,263.9 750.7,266.5 750.3,305.8" fill="#b06a2c" fill-opacity="0.32" stroke="#b06a2c" stroke-width="1.6"/>
+<text x="700" y="326" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">blog</text>
+<text x="700" y="341" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">96 MB</text>
+<polygon points="236.1,470.0 246.9,502.2 213.7,512.3 190.9,517.8 168.8,519.1 145.9,512.7 113.8,501.9 123.8,470.0 145.7,453.5 143.7,424.5 165.9,408.3 193.8,409.6 215.9,425.0 214.9,453.2" fill="#4a8a4a" fill-opacity="0.32" stroke="#4a8a4a" stroke-width="1.6"/>
+<text x="180" y="466" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">wallpaper</text>
+<text x="180" y="481" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">16 MB</text>
+<polygon points="193.4,150.0 165.3,167.0 163.9,192.5 144.0,211.4 115.9,211.7 90.9,199.0 93.4,167.6 79.7,150.0 62.8,117.6 92.9,103.5 118.7,100.5 141.2,100.8 161.9,110.0 195.9,118.3" fill="#9e4f4f" fill-opacity="0.32" stroke="#9e4f4f" stroke-width="1.6"/>
+<text x="130" y="146" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">carte</text>
+<text x="130" y="161" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">19 MB</text>
+<polygon points="470.5,120.0 460.0,139.3 456.5,165.8 436.1,190.5 409.6,165.4 393.7,152.9 368.0,145.0 361.5,120.0 361.7,91.9 388.5,80.6 411.8,84.2 433.9,59.1 461.7,67.7 466.3,97.7" fill="#5f7a3a" fill-opacity="0.32" stroke="#5f7a3a" stroke-width="1.6"/>
+<text x="420" y="116" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">moss</text>
+<text x="420" y="131" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">11 MB</text>
+<polygon points="617.3,90.0 611.1,114.6 580.7,116.0 569.4,131.3 547.1,146.5 527.8,130.4 514.6,111.9 521.2,90.0 524.5,72.9 520.8,40.8 548.0,37.6 568.5,52.7 587.7,55.2 601.2,70.1" fill="#333333" fill-opacity="0.32" stroke="#333333" stroke-width="1.6"/>
+<text x="560" y="86" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">locked</text>
+<text x="560" y="101" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">2 MB</text>
+<polygon points="533.0,620.0 513.9,641.1 491.5,647.0 480.3,664.9 459.1,667.7 435.3,663.5 423.9,642.2 438.8,620.0 429.0,600.3 432.8,573.3 459.3,573.1 480.1,575.8 494.1,589.8 508.8,601.3" fill="#8a5a9e" fill-opacity="0.32" stroke="#8a5a9e" stroke-width="1.6"/>
+<text x="470" y="616" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">accrue</text>
+<text x="470" y="631" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">2 MB</text>
+<polygon points="891.5,470.0 883.0,495.5 851.5,496.9 840.3,514.9 816.5,529.2 796.1,512.5 781.9,493.1 790.0,470.0 791.6,451.5 788.2,417.6 817.7,416.0 839.1,430.3 859.4,433.2 873.3,449.1" fill="#5a7a8a" fill-opacity="0.32" stroke="#5a7a8a" stroke-width="1.6"/>
+<text x="830" y="466" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">experiment2</text>
+<text x="830" y="481" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">5 MB</text>
+<polygon points="363.7,640.0 345.5,652.3 347.7,674.7 332.2,693.4 310.7,680.7 295.2,671.1 287.8,655.5 278.1,640.0 268.3,615.1 294.3,607.8 313.1,609.9 329.8,597.2 348.6,604.1 365.0,618.3" fill="#a5812c" fill-opacity="0.32" stroke="#a5812c" stroke-width="1.6"/>
+<text x="320" y="636" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">dla</text>
+<text x="320" y="651" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">764 KB</text>
+<polygon points="904.0,250.0 880.1,264.5 873.9,280.0 863.0,306.8 838.9,298.7 822.3,284.8 813.9,267.4 811.8,250.0 797.0,224.5 816.4,207.8 842.4,216.9 859.4,208.7 879.8,212.6 897.1,227.3" fill="#2c6a6a" fill-opacity="0.32" stroke="#2c6a6a" stroke-width="1.6"/>
+<text x="850" y="246" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">swarm</text>
+<text x="850" y="261" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">2 MB</text>
+<polygon points="131.8,320.0 146.6,347.3 122.1,360.3 97.7,353.8 79.9,364.4 59.3,358.4 40.1,344.0 36.7,320.0 61.0,306.0 62.8,285.9 76.6,261.1 101.0,271.8 118.6,284.1 125.7,302.8" fill="#c25a5a" fill-opacity="0.32" stroke="#c25a5a" stroke-width="1.6"/>
+<text x="90" y="316" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">memory</text>
+<text x="90" y="331" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">2 MB</text>
+<polygon points="668.8,560.0 670.9,574.9 657.0,581.4 644.0,577.7 633.3,589.3 618.9,586.4 614.8,572.1 613.2,560.0 620.8,550.7 622.4,537.9 631.7,523.5 645.7,535.1 653.6,543.0 664.9,548.0" fill="#7a7a3a" fill-opacity="0.32" stroke="#7a7a3a" stroke-width="1.6"/>
+<text x="640" y="556" fill="#e8eef4" font-family="monospace" font-size="12" text-anchor="middle">boxfortune</text>
+<text x="640" y="571" fill="#c9d4e0" font-family="monospace" font-size="10" text-anchor="middle">24 KB</text>
+<circle cx="545" cy="700" r="5" fill="none" stroke="#d4a24a" stroke-width="1.5"/>
+<text x="545" y="718" fill="#d4a24a" font-family="monospace" font-size="10" text-anchor="middle">22   ssh</text>
+<circle cx="250" cy="700" r="5" fill="none" stroke="#d4a24a" stroke-width="1.5"/>
+<text x="250" y="718" fill="#d4a24a" font-family="monospace" font-size="10" text-anchor="middle">8765 psynth</text>
+<circle cx="760" cy="700" r="5" fill="none" stroke="#d4a24a" stroke-width="1.5"/>
+<text x="760" y="718" fill="#d4a24a" font-family="monospace" font-size="10" text-anchor="middle">5901 vnc :1</text>
+<circle cx="860" cy="700" r="5" fill="none" stroke="#d4a24a" stroke-width="1.5"/>
+<text x="860" y="718" fill="#d4a24a" font-family="monospace" font-size="10" text-anchor="middle">8787 tailscale</text>
+<text x="20" y="716" fill="#d4a24a" font-family="monospace" font-size="11">HARBOURS (listening ports, real):</text>
+<text x="700" y="600" fill="#c9d4e0" font-family="monospace" font-size="12">INHABITANTS</text>
+<text x="700" y="620" fill="#9fb0bf" font-family="monospace" font-size="10">claude      6d16h  287MB</text>
+<text x="700" y="634" fill="#9fb0bf" font-family="monospace" font-size="10">psynth      4d17h  242MB</text>
+<text x="700" y="648" fill="#9fb0bf" font-family="monospace" font-size="10">Xtigervnc   6d18h  202MB</text>
+<text x="700" y="662" fill="#9fb0bf" font-family="monospace" font-size="10">loupe       2d16h  271MB</text>
+<text x="700" y="676" fill="#9fb0bf" font-family="monospace" font-size="10">accrue      6d00h   —</text>
+<text x="700" y="694" fill="#7a8a99" font-family="monospace" font-size="9">uptime / RSS measured live</text>
+<polyline points="20,658.0 21,654.0 22,658.0 23,658.0 24,670.0 25,666.0 26,670.0 27,650.0 28,650.0 29,654.0 30,658.0 31,658.0 32,654.0 33,658.0 34,666.0 35,666.0 36,658.0 37,650.0 38,658.0 39,654.0 40,658.0 41,650.0 42,650.0 43,666.0 44,670.0 45,650.0 46,654.0 47,666.0 48,666.0 49,666.0 50,650.0 51,650.0 52,670.0 53,666.0 54,654.0 55,654.0 56,658.0 57,650.0 58,650.0 59,654.0 60,654.0 61,670.0 62,670.0 63,666.0 64,654.0 65,658.0 66,650.0 67,650.0 68,670.0 69,666.0 70,650.0 71,650.0 72,650.0 73,658.0 74,658.0 75,670.0 76,670.0 77,654.0 78,650.0 79,654.0 80,666.0 81,666.0 82,650.0 83,658.0 84,670.0 85,670.0 86,670.0 87,646.0 88,646.0 89,670.0 90,666.0 91,670.0 92,666.0 93,670.0 94,670.0 95,670.0 96,654.0 97,650.0 98,650.0 99,654.0 100,658.0 101,658.0 102,658.0 103,650.0 104,650.0 105,662.0 106,658.0 107,650.0 108,650.0 109,646.0 110,650.0 111,650.0 112,662.0 113,658.0 114,654.0 115,654.0 116,662.0 117,654.0 118,658.0 119,650.0 120,650.0 121,654.0 122,654.0 123,650.0 124,650.0 125,650.0 126,662.0 127,666.0 128,670.0 129,670.0 130,670.0 131,670.0 132,666.0 133,666.0 134,666.0 135,650.0 136,650.0 137,650.0 138,654.0 139,650.0 140,658.0 141,662.0 142,654.0 143,654.0 144,670.0 145,666.0 146,670.0 147,666.0 148,670.0 149,658.0 150,658.0 151,650.0 152,650.0 153,662.0 154,658.0 155,658.0 156,650.0 157,650.0 158,658.0 159,662.0 160,650.0 161,650.0 162,650.0 163,650.0 164,646.0 165,650.0 166,646.0 167,662.0 168,658.0 169,670.0 170,662.0 171,670.0 172,650.0 173,650.0 174,650.0 175,650.0 176,662.0 177,658.0 178,654.0 179,670.0 180,670.0 181,666.0 182,670.0 183,650.0 184,650.0 185,650.0 186,658.0 187,662.0 188,650.0 189,650.0 190,650.0 191,650.0 192,658.0 193,662.0 194,662.0 195,654.0 196,650.0 197,662.0 198,658.0 199,650.0 200,650.0 201,650.0 202,666.0 203,666.0 204,650.0 205,650.0 206,658.0 207,662.0 208,666.0 209,670.0 210,670.0 211,658.0 212,662.0 213,650.0 214,650.0 215,674.0 216,658.0 217,658.0 218,646.0 219,650.0 220,662.0 221,666.0 222,662.0 223,654.0 224,658.0 225,670.0 226,666.0 227,650.0 228,654.0 229,658.0 230,654.0 231,658.0 232,650.0 233,654.0 234,650.0 235,650.0 236,662.0 237,658.0 238,658.0 239,650.0 240,650.0 241,654.0 242,654.0 243,658.0 244,654.0 245,650.0 246,650.0 247,650.0 248,658.0 249,662.0 250,646.0 251,650.0 252,662.0 253,658.0 254,658.0 255,650.0 256,650.0 257,662.0 258,658.0 259,654.0 260,650.0 261,662.0 262,670.0 263,666.0 264,650.0 265,650.0 266,650.0 267,658.0 268,658.0 269,658.0 270,654.0 271,650.0 272,650.0 273,666.0 274,666.0 275,670.0 276,666.0 277,670.0 278,658.0 279,650.0 280,662.0 281,666.0 282,654.0 283,658.0 284,682.0 285,670.0 286,670.0 287,650.0 288,650.0 289,662.0 290,654.0 291,650.0 292,650.0 293,650.0 294,662.0 295,666.0 296,658.0 297,658.0 298,650.0 299,650.0 300,650.0 301,654.0 302,654.0 303,650.0 304,650.0 305,666.0 306,654.0 307,662.0 308,662.0 309,658.0 310,666.0 311,670.0 312,650.0 313,650.0 314,670.0 315,670.0 316,662.0 317,650.0 318,650.0 319,666.0 320,666.0 321,654.0 322,654.0 323,662.0 324,654.0 325,650.0 326,658.0 327,654.0 328,650.0 329,650.0 330,658.0 331,654.0 332,658.0 333,670.0 334,666.0 335,650.0 336,650.0 337,666.0 338,666.0 339,674.0 340,658.0 341,654.0 342,670.0 343,666.0 344,650.0 345,654.0 346,650.0 347,658.0 348,654.0 349,650.0 350,650.0 351,662.0 352,658.0 353,674.0 354,666.0 355,666.0 356,654.0 357,650.0 358,654.0 359,658.0 360,650.0 361,646.0 362,646.0 363,658.0 364,658.0 365,650.0 366,650.0 367,666.0 368,666.0 369,666.0 370,666.0 371,666.0 372,650.0 373,650.0 374,670.0 375,670.0 376,650.0 377,650.0 378,650.0 379,662.0 380,654.0 381,646.0 382,650.0 383,666.0 384,662.0 385,666.0 386,654.0 387,650.0 388,654.0 389,658.0 390,666.0 391,670.0 392,670.0 393,650.0 394,650.0 395,658.0 396,658.0 397,666.0 398,666.0 399,666.0" fill="none" stroke="#c25a5a" stroke-width="1.2" stroke-opacity="0.9"/>
+<text x="20" y="660" fill="#c25a5a" font-family="monospace" font-size="11">CLIMATE, last 24h @1Hz: 48.0-58.0C (n=3812)</text>
+<text x="20" y="740" fill="#7a8a99" font-family="monospace" font-size="9">the whole map sits on this: the box has a body temperature and it flickers.</text>
+</svg>
